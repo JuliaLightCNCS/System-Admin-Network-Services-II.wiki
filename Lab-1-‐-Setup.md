@@ -15,6 +15,7 @@
 3. Install-ADDSForest -DomainName julia.local
 
 **IP Configurations**
+
 LAN: 10.0.3.1
 
 WAN: 10.0.17.108
