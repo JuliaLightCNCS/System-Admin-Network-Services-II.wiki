@@ -1,12 +1,13 @@
 **Problems**
 1. Can't get into Pfsense even when settings are correct
 2. DNS not working on mgmt01
+3. Can't get wks connected to DNS
 
 **Fixes**
 1. Restart after any changes
 2. Making sure that DNS and Gateway are the LAN
 3. Cabled correctly(On LAN not WAN)
-4. Making sure DNS is on the right IP address
+4. Making sure DNS is on the right IP address(for wks making sure it was on AD not MGMT ip for DNS)
 
 **New Info**
 1. Installing AD in powershell
@@ -15,6 +16,11 @@
 1. powershell
 2. Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 3. Install-ADDSForest -DomainName julia.local
+4. Get-ADComputer -Filter *
+5. Get-ADUser -filter 'name -like "julia*"' -Properties MemberOf
+6. Get-DnsClientServerAddress
+7. Get-DnsServerResourceRecord -ZoneName julia.local -ComputerName ad01-julia -RRtype A
+8. Test-NetConnection champlain.edu -TraceRoute -Hops 3
 
 **IP Configurations**
 
