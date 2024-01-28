@@ -9,18 +9,18 @@
 3. Cabled correctly(On LAN not WAN)
 4. Making sure DNS is on the right IP address(for wks making sure it was on AD not MGMT ip for DNS)
 
-**New Info**
+**Installation Commands**
 1. Installing AD in powershell
+2. Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+3. Install-ADDSForest -DomainName julia.local
 
 **Commands**
 1. powershell
-2. Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
-3. Install-ADDSForest -DomainName julia.local
-4. Get-ADComputer -Filter *
-5. Get-ADUser -filter 'name -like "julia*"' -Properties MemberOf
-6. Get-DnsClientServerAddress
-7. Get-DnsServerResourceRecord -ZoneName julia.local -ComputerName ad01-julia -RRtype A
-8. Test-NetConnection champlain.edu -TraceRoute -Hops 3
+2. Get-ADComputer -Filter *
+3. Get-ADUser -filter 'name -like "julia*"' -Properties MemberOf
+4. Get-DnsClientServerAddress
+5. Get-DnsServerResourceRecord -ZoneName julia.local -ComputerName ad01-julia -RRtype A
+6. Test-NetConnection champlain.edu -TraceRoute -Hops 3
 
 **IP Configurations**
 
