@@ -5,6 +5,7 @@
 2. Unable to access directories 
 3. Can't access snmpwalk for web01
 4. Can't ping using hostname from web01
+5. Can't SSH into AD 
 
 **SOLUTIONS**
 1. Adding NMON to DNS
