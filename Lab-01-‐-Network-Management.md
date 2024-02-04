@@ -1,3 +1,5 @@
+**[SNMP LEARNING LINK](https://github.com/JuliaLightCNCS/System-Admin-Network-Services-II/wiki/SNMP)**
+
 **PROBLEMS**
 1. SSH wasn't working
 2. Unable to access directories 
