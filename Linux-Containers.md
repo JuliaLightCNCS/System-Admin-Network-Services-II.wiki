@@ -1,0 +1,3 @@
+- Docker: A mature Open source container solution based on previous solutions like BSD jails. Is a company and a product
+- DIY Containers Examples: live cam app and calendar app
+- Advantages: Build, ship, and run any app anywhere. OS and software dependencies are packaged within the application container, vastly simplifying the management of software and version dependencies
