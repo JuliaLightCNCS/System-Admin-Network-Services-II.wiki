@@ -1,8 +1,3 @@
-This project is to build a Dockerized Wordpress. 
-
-**Differences In Set Up**
-
-
 
 **Documentation**
 
