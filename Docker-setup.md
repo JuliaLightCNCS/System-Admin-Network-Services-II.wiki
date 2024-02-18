@@ -1,8 +1,21 @@
-This project is to build a Dockerized Wordpress. 
+This project is to build a Dockerized Wordpress at the end of it. 
 
 **Basic Information**
 - IPv4 address: 10.0.3.12
 - Hostname: docker01-julia
 - Set to LAN not WAN
 
+**Basic Information Picture**
+
+![docker ip](https://github.com/JuliaLightCNCS/System-Admin-Network-Services-II/assets/112506832/8bfc7b96-d821-43ae-bcad-dcad60ec3f30)
+
 **Differences In Set Up**
+- Have to edit a whole file with correct indentation
+
+**Commands**
+- sudo vi /etc/netplan/01-network-manager-all.yaml
+- sudo netplan apply
+- ip a
+- ip route show
+- run -h custom.hostname -ti ubuntu bash
+- hostnamectl
