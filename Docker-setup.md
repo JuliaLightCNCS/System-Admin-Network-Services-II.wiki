@@ -19,3 +19,11 @@ This project is to build a Dockerized Wordpress at the end of it.
 - ip route show
 - run -h custom.hostname -ti ubuntu bash
 - hostnamectl
+- sudo adduser julia
+- sudo usermod -aG adm julia 
+- sudo adduser julia sudo 
+- id julia
+- su - julia
+
+**Deliverables for Lab**
+https://docs.google.com/document/d/1cGiV7_DKADcxajxyDvbiyyNx9GRYDWcBlLuwus7GyTI/edit?usp=sharing
