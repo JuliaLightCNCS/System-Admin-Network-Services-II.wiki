@@ -25,6 +25,17 @@ This project is to build a Dockerized Wordpress at the end of it.
 - id julia
 - su - julia
 
+**Docker Setup Commands**
+- sudo apt update
+- sudo apt install apt-transport-https ca-certificates curl software-properties-common
+- curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+- sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+- sudo apt install docker-ce
+- sudo systemctl status docker
+- sudo usermod -aG docker julia
+- su - julia
+- groups
+
 **Deliverables for Lab**
 
 [Lab Deliverables](https://docs.google.com/document/d/1cGiV7_DKADcxajxyDvbiyyNx9GRYDWcBlLuwus7GyTI/edit?usp=sharing)
