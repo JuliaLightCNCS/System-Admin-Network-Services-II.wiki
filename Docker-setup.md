@@ -11,6 +11,7 @@ This project is to build a Dockerized Wordpress at the end of it.
 
 **Differences In Set Up**
 - Have to edit a whole file with correct indentation
+- The adding a user to a group is one or two more commands but it's more simple
 
 **Basic Setup Commands**
 - sudo vi /etc/netplan/01-network-manager-all.yaml
