@@ -12,7 +12,7 @@ This project is to build a Dockerized Wordpress at the end of it.
 **Differences In Set Up**
 - Have to edit a whole file with correct indentation
 
-**Commands**
+**Basic Setup Commands**
 - sudo vi /etc/netplan/01-network-manager-all.yaml
 - sudo netplan apply
 - ip a
@@ -25,7 +25,7 @@ This project is to build a Dockerized Wordpress at the end of it.
 - id julia
 - su - julia
 
-**Docker Setup Commands**
+**Installing Docker**
 - sudo apt update
 - sudo apt install apt-transport-https ca-certificates curl software-properties-common
 - curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
@@ -35,6 +35,15 @@ This project is to build a Dockerized Wordpress at the end of it.
 - sudo usermod -aG docker julia
 - su - julia
 - groups
+
+**Docker Arch Linux Container Commands**
+- cat /etc/lsb-release
+- echo "Current Kernal is: $(uname -a)"
+- docker run -it archlinux /bin/uname -a
+
+**Other Commands**
+- docker run -d -P training/webapp python app.py
+- docker ps
 
 **Deliverables for Lab**
 
