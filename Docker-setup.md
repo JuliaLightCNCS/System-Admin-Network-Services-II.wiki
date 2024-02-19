@@ -26,4 +26,5 @@ This project is to build a Dockerized Wordpress at the end of it.
 - su - julia
 
 **Deliverables for Lab**
-https://docs.google.com/document/d/1cGiV7_DKADcxajxyDvbiyyNx9GRYDWcBlLuwus7GyTI/edit?usp=sharing
+
+[Lab Deliverables](https://docs.google.com/document/d/1cGiV7_DKADcxajxyDvbiyyNx9GRYDWcBlLuwus7GyTI/edit?usp=sharing)
