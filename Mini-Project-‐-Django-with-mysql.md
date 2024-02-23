@@ -4,7 +4,7 @@ _The purpose of this is to learn how to use docker. I am building up a docker pr
 
 **Things to do Before Starting**
 - Install python on docker (sudo apt install python3 -y)
-- Install docker-compose on docker(https://docs.google.com/document/d/1faMRED5CNnE5BCRU62W_D1FGNvV5CAhWtNpb2PupGac/edit?usp=sharing)
+- Install docker-compose on docker (https://docs.google.com/document/d/1faMRED5CNnE5BCRU62W_D1FGNvV5CAhWtNpb2PupGac/edit?usp=sharing)
 
 **Documentation**
 - Create a directory: mkdir ./Django-MySQL/
@@ -20,6 +20,8 @@ _The purpose of this is to learn how to use docker. I am building up a docker pr
 - Make a new file in the directory called docker-compose.yml: vi docker.compose-yml _configure with these settings:_
 
 ![yaml](https://github.com/JuliaLightCNCS/System-Admin-Network-Services-II/assets/112506832/aa1f275a-96b2-4246-b8c4-9e5c9e627aec)
+
+- Make sure everything is **saved** and use the command systemctl reboot to refresh the system
 
 **Video**
 
