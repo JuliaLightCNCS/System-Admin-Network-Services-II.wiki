@@ -23,6 +23,16 @@ _The purpose of this is to learn how to use docker. I am building up a docker pr
 
 - Make sure everything is **saved** and use the command systemctl reboot to refresh the system
 
+- Go back to your django file by: cd django-mysql
+
+- Turn docker-compose on by: docker-compose up
+
+- Verify it's on: docker ps
+
+- To turn off: docker-compose stop
+
+- To run the manage.py file on the django container: docker-compose run --rm web python manage.py migrate
+
 **Video**
 
 **References**
