@@ -17,7 +17,7 @@ _The purpose of this is to learn how to use docker. I am building up a docker pr
 
 ![requirements text](https://github.com/JuliaLightCNCS/System-Admin-Network-Services-II/assets/112506832/c306af0b-2e8c-4264-9e92-d2c91e3f1b6a)
 
-- Make a new file in the directory called docker-compose.yml: vi docker.compose-yml _configure with these settings:_
+- Make a new file in the directory called docker-compose.yml: vi docker-compose.yml _configure with these settings:_
 
 ![yaml](https://github.com/JuliaLightCNCS/System-Admin-Network-Services-II/assets/112506832/aa1f275a-96b2-4246-b8c4-9e5c9e627aec)
 
@@ -34,6 +34,8 @@ _The purpose of this is to learn how to use docker. I am building up a docker pr
 - To run the manage.py file on the django container: docker-compose run --rm web python manage.py migrate
 
 **Video**
+
+https://youtu.be/2H621-8K5bs
 
 **References**
 - https://docs.google.com/document/d/1Sfmmw76C1V2ZTxeWdctdDXkvHglF13s7sFHW5nL7A6g/edit?usp=sharing 
