@@ -8,6 +8,7 @@
 
 **Problems**
 - git push is asking for a username and password to push then not pushing. When I try the public key way it's saying that I dont have permissions (on management).
+- When attempting to download git onto web01 it said there was not enough mirrors.
 
 **Useful Commands**
 - sudo rm -r -f /home/name/nameofdirectory (used to delete clone)
