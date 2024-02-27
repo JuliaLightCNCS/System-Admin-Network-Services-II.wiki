@@ -10,6 +10,9 @@
 - git push is asking for a username and password to push then not pushing. When I try the public key way it's saying that I dont have permissions (on management).
 - When attempting to download git onto web01 it said there was not enough mirrors.
 
+**Solutions**
+- Make sure DNS and the Gateway are on the correct IP addresses
+
 **Useful Commands**
 - sudo rm -r -f /home/name/nameofdirectory (used to delete clone)
 - git clone (the link that git hub provides when you press <> code)
