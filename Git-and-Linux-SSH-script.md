@@ -22,3 +22,5 @@
 - git push
 - echo hostname >> [filename]
 - git pull
+- mkdir [name of directory]
+- cd [name of directory]
