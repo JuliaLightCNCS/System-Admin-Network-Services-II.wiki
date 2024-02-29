@@ -13,10 +13,11 @@
 **Solutions**
 - Make sure DNS and the Gateway are on the correct IP addresses
 - git remote set-url origin
+- Delete and reclone
 
 **Useful Commands**
 - sudo rm -r /home/name/nameofdirectory (used to delete clone)
-- git clone (the link that git hub provides when you press <> code)
+- git clone
 - git add . 
 - git status
 - git commit -m "new commits"
