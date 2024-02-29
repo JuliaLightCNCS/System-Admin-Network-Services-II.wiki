@@ -15,7 +15,7 @@
 - git remote set-url origin
 
 **Useful Commands**
-- sudo rm -r -f /home/name/nameofdirectory (used to delete clone)
+- sudo rm -r /home/name/nameofdirectory (used to delete clone)
 - git clone (the link that git hub provides when you press <> code)
 - git add . 
 - git status
@@ -25,3 +25,4 @@
 - git pull
 - mkdir [name of directory]
 - cd [name of directory]
+- pwd
