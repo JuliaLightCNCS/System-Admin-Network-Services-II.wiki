@@ -12,6 +12,7 @@
 
 **Solutions**
 - Make sure DNS and the Gateway are on the correct IP addresses
+- git remote set-url origin
 
 **Useful Commands**
 - sudo rm -r -f /home/name/nameofdirectory (used to delete clone)
