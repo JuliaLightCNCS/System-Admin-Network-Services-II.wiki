@@ -1,3 +1,7 @@
+**Centos 7 setup**
+
+**Rocky setup**
+
 **Commands to install ansible**
 
 **Other commands that can be useful**
