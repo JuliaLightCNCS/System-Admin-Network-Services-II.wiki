@@ -9,7 +9,8 @@
 **Rocky setup**
 - nmtui go into ens192(might be called something different) and follow IPv4 setup settings
 
-**Commands to install ansible**
+**Command to install ansible**
+- sudo apt install ansible sshpass python3-paramiko
 
 **Other commands that can be useful**
 
