@@ -11,4 +11,17 @@
 * To move a computer to a new OU in Powershell, use the command, Get-ADComputer -Identity COMPUTERNAME | Move-ADObject -TargetPatch "OU=Destination OU,DC=domain,DC=local"
 
 **Searching the Event Log using Powershell**
-*
+* Get-EventLog -LogName System -InstanceID 302 to get the putty installation log.
+
+**Making a GPO to Install Software**
+* First, create a file share to contain the software, with correct permissions
+* Download the PuTTy .msi installer file and put it into the file share folder that you created
+* Download Group Policy Management on the Management VM
+* In Group Policy Management, create a GPO in the new OU you created earlier to deploy software
+* Edit the GPO and navigate to Computer Configuration > Policies > Software Settings > Software Installation, and set the putty .msi installer as a software installation file
+* On the Workstation in the software deployment OU, run gpupdate /force to apply the changes. This will likely provoke a restart
+* After the system restarts, PuTTy will be installed
+
+**Shares**
+* Make sure the server has the right installations on it(file manager)
+* make the file path easy
